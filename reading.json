@@ -1,5 +1,5 @@
 {
- "newest": "2026-11-28T05:29:48Z",
+ "newest": "2026-11-28T15:59:22Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,6 +35,11 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Book T round 5: the 13 cards of the Nov 28 review, redone and checked… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9",
+     "date": "2026-11-28T15:59:22Z"
+    },
+    {
      "title": "research: Book T painting review against Book T words (Nov 28) (#150) (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a",
      "date": "2026-11-28T05:29:48Z"
@@ -43,11 +48,6 @@
      "title": "Book T: cards keep the full-size painting (848 px, was 600); a zodiac… (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/e230a46eda173ef507b3bd62053aae0827415347",
      "date": "2026-11-28T05:26:42Z"
-    },
-    {
-     "title": "Book T: each card's ring as its own SVG (tarot/book-t/rings), for the… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/14cef6b94082cfdfc2b0221264ecf8459009ead6",
-     "date": "2026-11-28T03:41:06Z"
     }
    ]
   },
