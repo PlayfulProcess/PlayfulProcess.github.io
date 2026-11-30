@@ -5,8 +5,22 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-11-28T15:59:22Z</updated>
+  <updated>2026-11-29T19:58:15Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Book T: the printed deck and recursive.eco, in the deck&#x27;s description… (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633</id>
+    <updated>2026-11-29T19:58:15Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>Book T: the wheel of the heavens, drawn from the deck&#x27;s own metadata … (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0</id>
+    <updated>2026-11-29T19:43:13Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Book T round 5: the 13 cards of the Nov 28 review, redone and checked… (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9"/>
@@ -54,20 +68,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/6549500165337ba292993247fab872990b4a0d32"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/6549500165337ba292993247fab872990b4a0d32</id>
     <updated>2026-11-26T22:14:26Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Merge main into footer-newsletter-route: keep the route&#x27;s own error m… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/ec11c4e28186a5480fa5b981be2576df9bb80bf0"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/ec11c4e28186a5480fa5b981be2576df9bb80bf0</id>
-    <updated>2026-11-26T20:21:28Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Research note: which Book T court card is which Waite card (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/c12e4628c83339d03bd32ba5ef0e7d9b7f85aee1"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/c12e4628c83339d03bd32ba5ef0e7d9b7f85aee1</id>
-    <updated>2026-11-26T20:00:06Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>

@@ -1,5 +1,5 @@
 {
- "newest": "2026-11-28T15:59:22Z",
+ "newest": "2026-11-29T19:58:15Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Book T: the printed deck and recursive.eco, in the deck's description… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633",
+     "date": "2026-11-29T19:58:15Z"
+    },
+    {
+     "title": "Book T: the wheel of the heavens, drawn from the deck's own metadata … (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0",
+     "date": "2026-11-29T19:43:13Z"
+    },
+    {
      "title": "Book T round 5: the 13 cards of the Nov 28 review, redone and checked… (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9",
      "date": "2026-11-28T15:59:22Z"
-    },
-    {
-     "title": "research: Book T painting review against Book T words (Nov 28) (#150) (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a",
-     "date": "2026-11-28T05:29:48Z"
-    },
-    {
-     "title": "Book T: cards keep the full-size painting (848 px, was 600); a zodiac… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/e230a46eda173ef507b3bd62053aae0827415347",
-     "date": "2026-11-28T05:26:42Z"
     }
    ]
   },
