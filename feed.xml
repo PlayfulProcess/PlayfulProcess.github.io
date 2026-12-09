@@ -5,8 +5,15 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-11-29T19:58:15Z</updated>
+  <updated>2026-12-08T16:56:06Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Book T: court-card pairing under Waite; the 1912 footnote leaves the … (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223</id>
+    <updated>2026-12-08T16:56:06Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Book T: the printed deck and recursive.eco, in the deck&#x27;s description… (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633"/>
@@ -61,13 +68,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/f30631bf3534a0ecaf6ae74537161b8376d9c651"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/f30631bf3534a0ecaf6ae74537161b8376d9c651</id>
     <updated>2026-11-26T22:27:07Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Talk about it: send the deck&#x27;s recursive.eco id and each card&#x27;s node (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/6549500165337ba292993247fab872990b4a0d32"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/6549500165337ba292993247fab872990b4a0d32</id>
-    <updated>2026-11-26T22:14:26Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>

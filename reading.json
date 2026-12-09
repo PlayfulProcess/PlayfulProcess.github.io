@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-05T14:40:00Z",
+ "newest": "2026-12-08T16:56:06Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,6 +35,11 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Book T: court-card pairing under Waite; the 1912 footnote leaves the … (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223",
+     "date": "2026-12-08T16:56:06Z"
+    },
+    {
      "title": "Book T: the printed deck and recursive.eco, in the deck's description… (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633",
      "date": "2026-11-29T19:58:15Z"
@@ -43,11 +48,6 @@
      "title": "Book T: the wheel of the heavens, drawn from the deck's own metadata … (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0",
      "date": "2026-11-29T19:43:13Z"
-    },
-    {
-     "title": "Book T round 5: the 13 cards of the Nov 28 review, redone and checked… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9",
-     "date": "2026-11-28T15:59:22Z"
     }
    ]
   },
