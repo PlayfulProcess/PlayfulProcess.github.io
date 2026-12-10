@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-08T16:56:06Z",
+ "newest": "2026-12-10T01:28:51Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
-     "title": "Book T: court-card pairing under Waite; the 1912 footnote leaves the … (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223",
-     "date": "2026-12-08T16:56:06Z"
+     "title": "Link every card to the same card in every deck, side by side (#157) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/d44979f78facc92322df9534048f4d09426dbe8c",
+     "date": "2026-12-10T01:28:51Z"
     },
     {
-     "title": "Book T: the printed deck and recursive.eco, in the deck's description… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633",
-     "date": "2026-11-29T19:58:15Z"
+     "title": "Say which meanings are ours; publish the Bashar course; add The Permi… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/5d0850d2e5893fedd05781c50a6432a81bade3ec",
+     "date": "2026-12-10T00:54:49Z"
     },
     {
-     "title": "Book T: the wheel of the heavens, drawn from the deck's own metadata … (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0",
-     "date": "2026-11-29T19:43:13Z"
+     "title": "recursive.eco: map tarot-according-to-bashar-course → fbbbe724-55df-4… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/a63e897517d74b8f73b6e681941e22c0dbf56b56",
+     "date": "2026-12-09T20:17:26Z"
     }
    ]
   },
