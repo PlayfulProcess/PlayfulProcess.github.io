@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-10T01:28:51Z",
+ "newest": "2026-12-11T06:14:32Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,6 +35,11 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Bashar course: two chapters from his official channel, official links… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/01a0faf1b3f799670f6a7cabceae1f65bcba9d78",
+     "date": "2026-12-11T06:14:32Z"
+    },
+    {
      "title": "Link every card to the same card in every deck, side by side (#157) (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/d44979f78facc92322df9534048f4d09426dbe8c",
      "date": "2026-12-10T01:28:51Z"
@@ -43,11 +48,6 @@
      "title": "Say which meanings are ours; publish the Bashar course; add The Permi… (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/5d0850d2e5893fedd05781c50a6432a81bade3ec",
      "date": "2026-12-10T00:54:49Z"
-    },
-    {
-     "title": "recursive.eco: map tarot-according-to-bashar-course → fbbbe724-55df-4… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/a63e897517d74b8f73b6e681941e22c0dbf56b56",
-     "date": "2026-12-09T20:17:26Z"
     }
    ]
   },

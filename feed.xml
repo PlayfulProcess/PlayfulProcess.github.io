@@ -5,8 +5,15 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-12-10T01:28:51Z</updated>
+  <updated>2026-12-11T06:14:32Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Bashar course: two chapters from his official channel, official links… (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/01a0faf1b3f799670f6a7cabceae1f65bcba9d78"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/01a0faf1b3f799670f6a7cabceae1f65bcba9d78</id>
+    <updated>2026-12-11T06:14:32Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Link every card to the same card in every deck, side by side (#157) (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/d44979f78facc92322df9534048f4d09426dbe8c"/>
@@ -68,13 +75,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a</id>
     <updated>2026-11-28T05:29:48Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Book T: cards keep the full-size painting (848 px, was 600); a zodiac… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/e230a46eda173ef507b3bd62053aae0827415347"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/e230a46eda173ef507b3bd62053aae0827415347</id>
-    <updated>2026-11-28T05:26:42Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>
