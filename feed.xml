@@ -5,8 +5,15 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-12-11T06:14:32Z</updated>
+  <updated>2026-12-11T16:19:45Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Bashar course: &quot;A story built so it cannot lose&quot; (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16</id>
+    <updated>2026-12-11T16:19:45Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Bashar course: two chapters from his official channel, official links… (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/01a0faf1b3f799670f6a7cabceae1f65bcba9d78"/>
@@ -61,20 +68,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0</id>
     <updated>2026-11-29T19:43:13Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Book T round 5: the 13 cards of the Nov 28 review, redone and checked… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/ca177868d71099dfb20de0e25bab49a23d8d8ab9</id>
-    <updated>2026-11-28T15:59:22Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>research: Book T painting review against Book T words (Nov 28) (#150) (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/0597b1ef353bfc0a733b3ad46f47cba83da64e5a</id>
-    <updated>2026-11-28T05:29:48Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>
@@ -215,6 +208,13 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-iching/commit/441f661c6cb9d48a5440942ec8c393c620d39d41"/>
     <id>https://github.com/PlayfulProcess/recursive-iching/commit/441f661c6cb9d48a5440942ec8c393c620d39d41</id>
     <updated>2026-10-19T17:28:24Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>eco-links: View, Cast and Edit open Play and Cast (repatterning)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-repatterning/commit/c0533cbb5321a721b5dda5080b082d276e44a18f"/>
+    <id>https://github.com/PlayfulProcess/recursive-repatterning/commit/c0533cbb5321a721b5dda5080b082d276e44a18f</id>
+    <updated>2026-10-19T16:58:55Z</updated>
     <category term="recursive.eco"/>
   </entry>
 </feed>
