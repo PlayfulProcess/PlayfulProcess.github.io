@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-11T16:19:45Z",
+ "newest": "2026-12-15T13:03:47Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -85,6 +85,11 @@
    "feed": "https://john.onolan.org/rss/",
    "items": [
     {
+     "title": "The next jump",
+     "url": "https://john.onolan.org/ampcode/",
+     "date": "2026-12-15T13:03:47Z"
+    },
+    {
      "title": "I built a CLI for Ghost",
      "url": "https://john.onolan.org/i-built-a-cli-for-ghost/",
      "date": "2026-03-23T07:20:35Z"
@@ -93,11 +98,6 @@
      "title": "Open Source in the age of AI",
      "url": "https://john.onolan.org/open-source-in-the-age-of-ai/",
      "date": "2026-02-26T17:28:52Z"
-    },
-    {
-     "title": "I'm making an RSS reader",
-     "url": "https://john.onolan.org/making-an-rss-reader/",
-     "date": "2025-12-05T00:00:20Z"
     }
    ]
   }
