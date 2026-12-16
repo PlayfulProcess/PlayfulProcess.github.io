@@ -5,8 +5,22 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-12-11T16:19:45Z</updated>
+  <updated>2026-12-16T05:01:55Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Prince of Swords repaint: the crest rises from the winged crown, pent… (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e</id>
+    <updated>2026-12-16T05:01:55Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>Explanations fold behind an info icon (&gt; [!info]); Every deck shorter… (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8</id>
+    <updated>2026-12-16T04:46:15Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Bashar course: &quot;A story built so it cannot lose&quot; (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16"/>
@@ -54,20 +68,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/4f58427b07b017ec8f032bd6a9f5b4d723795223</id>
     <updated>2026-12-08T16:56:06Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Book T: the printed deck and recursive.eco, in the deck&#x27;s description… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/4b73943905b8b33adee382bd3882fb5aff9a2633</id>
-    <updated>2026-11-29T19:58:15Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Book T: the wheel of the heavens, drawn from the deck&#x27;s own metadata … (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/680d4d5dc907d12f60e3736d894fb19648dcf3a0</id>
-    <updated>2026-11-29T19:43:13Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>

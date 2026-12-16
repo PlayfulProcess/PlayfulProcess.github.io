@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-15T13:03:47Z",
+ "newest": "2026-12-16T05:01:55Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Prince of Swords repaint: the crest rises from the winged crown, pent… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e",
+     "date": "2026-12-16T05:01:55Z"
+    },
+    {
+     "title": "Explanations fold behind an info icon (> [!info]); Every deck shorter… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8",
+     "date": "2026-12-16T04:46:15Z"
+    },
+    {
      "title": "Bashar course: \"A story built so it cannot lose\" (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16",
      "date": "2026-12-11T16:19:45Z"
-    },
-    {
-     "title": "Bashar course: two chapters from his official channel, official links… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/01a0faf1b3f799670f6a7cabceae1f65bcba9d78",
-     "date": "2026-12-11T06:14:32Z"
-    },
-    {
-     "title": "Link every card to the same card in every deck, side by side (#157) (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/d44979f78facc92322df9534048f4d09426dbe8c",
-     "date": "2026-12-10T01:28:51Z"
     }
    ]
   },
@@ -60,19 +60,19 @@
    "feed": "https://martinfowler.com/feed.atom",
    "items": [
     {
+     "title": "Fragments: December 15",
+     "url": "https://martinfowler.com/fragments/2026-12-15.html",
+     "date": "2026-12-15T14:29:00Z"
+    },
+    {
      "title": "Fragments: December 5",
      "url": "https://martinfowler.com/fragments/2026-12-05.html",
-     "date": "2026-12-05T14:40:00Z"
+     "date": "2026-12-06T01:10:00Z"
     },
     {
      "title": "Fragments: November 20",
      "url": "https://martinfowler.com/fragments/2026-11-20.html",
      "date": "2026-11-20T18:38:00Z"
-    },
-    {
-     "title": "Data Contracts",
-     "url": "https://martinfowler.com/articles/data-contracts.html",
-     "date": "2026-11-18T14:02:00Z"
     }
    ]
   },
