@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-16T05:01:55Z",
+ "newest": "2026-12-17T04:47:26Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
-     "title": "Prince of Swords repaint: the crest rises from the winged crown, pent… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e",
-     "date": "2026-12-16T05:01:55Z"
+     "title": "README to the current state; shop lists the two decks on sale at cost… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/2c16d412569b5865603d61e619960a7e97eb2f05",
+     "date": "2026-12-17T04:47:26Z"
     },
     {
-     "title": "Explanations fold behind an info icon (> [!info]); Every deck shorter… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8",
-     "date": "2026-12-16T04:46:15Z"
+     "title": "Book T: link the Game Crafter shop page at the top of the description… (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/0ca20b5691783c7cdb614e09b3deba45431499ae",
+     "date": "2026-12-17T04:00:03Z"
     },
     {
-     "title": "Bashar course: \"A story built so it cannot lose\" (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16",
-     "date": "2026-12-11T16:19:45Z"
+     "title": "Book T frames: print the glyphs gold, not blue (#168) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/040a6745f4cef6eed667002c2ab8b38551cd3fa1",
+     "date": "2026-12-17T03:03:43Z"
     }
    ]
   },
