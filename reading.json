@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-17T04:47:26Z",
+ "newest": "2026-12-18T07:55:56Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
-     "title": "README to the current state; shop lists the two decks on sale at cost… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/2c16d412569b5865603d61e619960a7e97eb2f05",
-     "date": "2026-12-17T04:47:26Z"
+     "title": "Book T round 7: the whole deck repainted in the Empress's style (#173) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/3d02ac7144238e407c9f033282e7219ac0445795",
+     "date": "2026-12-18T07:55:56Z"
     },
     {
-     "title": "Book T: link the Game Crafter shop page at the top of the description… (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/0ca20b5691783c7cdb614e09b3deba45431499ae",
-     "date": "2026-12-17T04:00:03Z"
+     "title": "Book T round 6: 18 cards repainted in the deck's fuller style (#172) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/b695584d4728fdb8d0dae6327be1bf9a0f9884f7",
+     "date": "2026-12-18T04:58:29Z"
     },
     {
-     "title": "Book T frames: print the glyphs gold, not blue (#168) (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/040a6745f4cef6eed667002c2ab8b38551cd3fa1",
-     "date": "2026-12-17T03:03:43Z"
+     "title": "Card pages: linked pictures become links, not raw Markdown (#171) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4667e1ff750fd1c54f6b76bcfe23257ec469a27d",
+     "date": "2026-12-17T23:12:08Z"
     }
    ]
   },
@@ -60,6 +60,11 @@
    "feed": "https://martinfowler.com/feed.atom",
    "items": [
     {
+     "title": "Owning the story and outsourcing visuals to AI",
+     "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+     "date": "2026-12-17T14:36:00Z"
+    },
+    {
      "title": "Fragments: December 15",
      "url": "https://martinfowler.com/fragments/2026-12-15.html",
      "date": "2026-12-15T14:29:00Z"
@@ -68,11 +73,6 @@
      "title": "Fragments: December 5",
      "url": "https://martinfowler.com/fragments/2026-12-05.html",
      "date": "2026-12-06T01:10:00Z"
-    },
-    {
-     "title": "Fragments: November 20",
-     "url": "https://martinfowler.com/fragments/2026-11-20.html",
-     "date": "2026-11-20T18:38:00Z"
     }
    ]
   },

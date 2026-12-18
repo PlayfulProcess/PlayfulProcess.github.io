@@ -5,8 +5,43 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-12-17T04:47:26Z</updated>
+  <updated>2026-12-18T07:55:56Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Book T round 7: the whole deck repainted in the Empress&#x27;s style (#173) (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/3d02ac7144238e407c9f033282e7219ac0445795"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/3d02ac7144238e407c9f033282e7219ac0445795</id>
+    <updated>2026-12-18T07:55:56Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>Book T round 6: 18 cards repainted in the deck&#x27;s fuller style (#172) (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/b695584d4728fdb8d0dae6327be1bf9a0f9884f7"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/b695584d4728fdb8d0dae6327be1bf9a0f9884f7</id>
+    <updated>2026-12-18T04:58:29Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>Card pages: linked pictures become links, not raw Markdown (#171) (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/4667e1ff750fd1c54f6b76bcfe23257ec469a27d"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/4667e1ff750fd1c54f6b76bcfe23257ec469a27d</id>
+    <updated>2026-12-17T23:12:08Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>README: nara and kali-paradevi are parked and private; drop their lin… (astrology)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-astrology/commit/ec10f74e3b9ed577bec35fb2c961d6bce20316d6"/>
+    <id>https://github.com/PlayfulProcess/recursive-astrology/commit/ec10f74e3b9ed577bec35fb2c961d6bce20316d6</id>
+    <updated>2026-12-17T16:16:12Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>README: the site is live and imported into recursive.eco (#25) (iching)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-iching/commit/51948797ecd2dedc8e0bec4d4549442a4a152b85"/>
+    <id>https://github.com/PlayfulProcess/recursive-iching/commit/51948797ecd2dedc8e0bec4d4549442a4a152b85</id>
+    <updated>2026-12-17T15:45:06Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>README to the current state; shop lists the two decks on sale at cost… (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/2c16d412569b5865603d61e619960a7e97eb2f05"/>
@@ -75,20 +110,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e</id>
     <updated>2026-12-16T05:01:55Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Explanations fold behind an info icon (&gt; [!info]); Every deck shorter… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/9eae43cca9b35c6a72389f0ee0ad71e11aedddf8</id>
-    <updated>2026-12-16T04:46:15Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Bashar course: &quot;A story built so it cannot lose&quot; (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/9c8c685d3bd826f233e8b0679c6b6234b778ae16</id>
-    <updated>2026-12-11T16:19:45Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>
@@ -194,27 +215,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-iching/commit/7efa09601e49857ff7f1bed837ec499ac69a8cde"/>
     <id>https://github.com/PlayfulProcess/recursive-iching/commit/7efa09601e49857ff7f1bed837ec499ac69a8cde</id>
     <updated>2026-10-19T19:09:36Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Add robots.txt, sitemap.xml and missing head tags (canonical, Open Gr… (repatterning)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-repatterning/commit/79f9c4c63bf468116a27022aae32168abde50082"/>
-    <id>https://github.com/PlayfulProcess/recursive-repatterning/commit/79f9c4c63bf468116a27022aae32168abde50082</id>
-    <updated>2026-10-19T18:42:23Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Add robots.txt, sitemap.xml and missing head tags (canonical, Open Gr… (astrology)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-astrology/commit/a6f6f4a5010babfab0d114ec401876bc1857bd0e"/>
-    <id>https://github.com/PlayfulProcess/recursive-astrology/commit/a6f6f4a5010babfab0d114ec401876bc1857bd0e</id>
-    <updated>2026-10-19T18:25:11Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>site-header: the assistant star on every page (repatterning)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-repatterning/commit/d625a072b41edd4055ca0f8e09d9b7f44cf386a9"/>
-    <id>https://github.com/PlayfulProcess/recursive-repatterning/commit/d625a072b41edd4055ca0f8e09d9b7f44cf386a9</id>
-    <updated>2026-10-19T17:33:53Z</updated>
     <category term="recursive.eco"/>
   </entry>
 </feed>
