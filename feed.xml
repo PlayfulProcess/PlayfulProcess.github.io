@@ -5,8 +5,22 @@
   <link rel="alternate" type="text/html" href="https://playfulprocess.github.io/"/>
   <link rel="self" type="application/atom+xml" href="https://playfulprocess.github.io/feed.xml"/>
   <id>https://playfulprocess.github.io/</id>
-  <updated>2026-12-18T07:55:56Z</updated>
+  <updated>2026-12-18T22:41:58Z</updated>
   <author><name>PlayfulProcess</name></author>
+  <entry>
+    <title>Book T: the site&#x27;s pages show the WebP cards too (#175) (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/14d9fc41da3076fdf731c4c17832ed75ae043253"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/14d9fc41da3076fdf731c4c17832ed75ae043253</id>
+    <updated>2026-12-18T22:41:58Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
+  <entry>
+    <title>Book T: cards shown as WebP rendered from the framed SVGs (#174) (tarot)</title>
+    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/c0a3c4cae8243f4b011c5627fa068867a191bff9"/>
+    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/c0a3c4cae8243f4b011c5627fa068867a191bff9</id>
+    <updated>2026-12-18T22:33:20Z</updated>
+    <category term="recursive.eco"/>
+  </entry>
   <entry>
     <title>Book T round 7: the whole deck repainted in the Empress&#x27;s style (#173) (tarot)</title>
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/3d02ac7144238e407c9f033282e7219ac0445795"/>
@@ -96,20 +110,6 @@
     <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/f137cece3c2356babb2d6c8b4ae6cce7d02e0eda"/>
     <id>https://github.com/PlayfulProcess/recursive-tarot/commit/f137cece3c2356babb2d6c8b4ae6cce7d02e0eda</id>
     <updated>2026-12-16T15:38:45Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Book T court cards: the court&#x27;s place on the Tree replaces the repeat… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/e9e38a3e71df878870415e9e479f72d77474ddbe"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/e9e38a3e71df878870415e9e479f72d77474ddbe</id>
-    <updated>2026-12-16T15:28:27Z</updated>
-    <category term="recursive.eco"/>
-  </entry>
-  <entry>
-    <title>Prince of Swords repaint: the crest rises from the winged crown, pent… (tarot)</title>
-    <link rel="alternate" href="https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e"/>
-    <id>https://github.com/PlayfulProcess/recursive-tarot/commit/e93a963acc5b81175112250e29d8d53907da9c0e</id>
-    <updated>2026-12-16T05:01:55Z</updated>
     <category term="recursive.eco"/>
   </entry>
   <entry>

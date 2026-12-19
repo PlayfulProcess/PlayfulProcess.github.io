@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-18T07:55:56Z",
+ "newest": "2026-12-18T22:41:58Z",
  "sources": [
   {
    "id": "playfulprocess",
@@ -35,19 +35,19 @@
    "feed": "feed.xml",
    "items": [
     {
+     "title": "Book T: the site's pages show the WebP cards too (#175) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/14d9fc41da3076fdf731c4c17832ed75ae043253",
+     "date": "2026-12-18T22:41:58Z"
+    },
+    {
+     "title": "Book T: cards shown as WebP rendered from the framed SVGs (#174) (tarot)",
+     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/c0a3c4cae8243f4b011c5627fa068867a191bff9",
+     "date": "2026-12-18T22:33:20Z"
+    },
+    {
      "title": "Book T round 7: the whole deck repainted in the Empress's style (#173) (tarot)",
      "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/3d02ac7144238e407c9f033282e7219ac0445795",
      "date": "2026-12-18T07:55:56Z"
-    },
-    {
-     "title": "Book T round 6: 18 cards repainted in the deck's fuller style (#172) (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/b695584d4728fdb8d0dae6327be1bf9a0f9884f7",
-     "date": "2026-12-18T04:58:29Z"
-    },
-    {
-     "title": "Card pages: linked pictures become links, not raw Markdown (#171) (tarot)",
-     "url": "https://github.com/PlayfulProcess/recursive-tarot/commit/4667e1ff750fd1c54f6b76bcfe23257ec469a27d",
-     "date": "2026-12-17T23:12:08Z"
     }
    ]
   },
